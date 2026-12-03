@@ -24,12 +24,30 @@ public class CRUD2 {
         
     }
     
-    public static void cadastrarAluno(){
+    public static void cadastrarCliente(){
         
         Scanner sc = new Scanner(System.in);
         
         System.out.println("Digite o nome do aluno:");
         String nome = sc.nextLine();
+        
+        String sql = "INSERT INTO cliente(nome_cliente) VALUES(?)";
+        
+        try{
+            
+            
+            
+        }catch(){
+            
+            
+            
+        }
+        
+    }
+    
+    public static void cadastrarPet(){
+
+
         
     }
     
